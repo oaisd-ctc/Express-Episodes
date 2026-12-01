@@ -10,11 +10,23 @@ string Train()
     }
     return input;
 }
-//intro
 
 bool gameActive = true;
 while (gameActive)
 {
-    //choose to stay on train, exit the train and visit the scene, or exit the program
-    //visit scene
+    string answer = Train();
+    if (answer == "y")
+    {
+        //visit scene    
+    }
+    else if (answer == "n")
+    {
+        //train continues to next stop
+    }
+    else if (answer == "e")
+    {
+        gameActive = false;
+        continue;
+    }
+    
 }
