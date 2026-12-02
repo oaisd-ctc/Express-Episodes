@@ -56,3 +56,36 @@ bool YesOrNo() // ask the player a yes or no question. Ask the question in the c
     return false; // returns false if input is "n" or "N"
 }
 
+
+
+void StayedEnding()
+{
+
+// if all options are exhausted, this message is shown:
+
+Console.WriteLine("You continue to pass every single stop the train reaches.");
+Console.WriteLine("You never leave the train. You always stay. You watch other passengers leave, but you always remain.");
+Console.WriteLine("You're scared of what will happen if you leave.");
+Console.WriteLine("...");
+Console.WriteLine("Eventually, the conductor asks you to leave the train. You refuse.");
+Console.WriteLine("The conductor kicks you off the train anyways, it is his train after all.");
+Console.WriteLine("... and you are greeted with... Nothing. You're in an void. Forever trapped in this void.");
+Console.WriteLine("You accept your fate. What else can you do?");
+Console.WriteLine("============ Uh Oh! ============");
+Console.WriteLine("It seems you got trapped in the void. Well... Would you like a second chance?");
+Console.WriteLine("Y/N");
+
+// user input here
+// if user says yes this message is shown:
+
+// if possible, simulate loading times for this message?
+Console.WriteLine("Setting it all back to where it started ...");
+// restart
+
+// if user says no:
+
+Console.WriteLine("Guess you'll stay here then. Have fun.");
+
+// close
+}
+
