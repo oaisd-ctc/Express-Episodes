@@ -60,6 +60,9 @@ while (gameActive)
     
 }
 
+void StayedEnding()
+{
+
 // if all options are exhausted, this message is shown:
 
 Console.WriteLine("You continue to pass every single stop the train reaches.");
@@ -86,4 +89,5 @@ Console.WriteLine("Setting it all back to where it started ...");
 Console.WriteLine("Guess you'll stay here then. Have fun.");
 
 // close
+}
 
