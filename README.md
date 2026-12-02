@@ -21,6 +21,6 @@ You might visit:
 - A city overrun by AI
   You get off the train to be greeted by a hologram, it tries to mimic the tone of a human but it just ends up sounding odd. nothing around you is "real" but the AI tries it's best to mimic everything manmade. But it always falls short and makes things feel hollow and lifeless. (bad ending)
 - Your house but... somethings not right.
-  It's your house..? but... that's not your family... everything looks the same... but those people sitting in the living room aren't the people you grew up with. they treat you like your family, but to you... these are complete strangers. what happened here!? every family portrait is exactly the same, just different people. (???? ending)
+  It's your house..? but... that's not your family... everything looks the same... but those people sitting in the living room aren't the people you grew up with. they treat you like your family, but to you... these are complete strangers. what happened!? every family portrait is exactly the same, just different people. (???? ending)
 - Mr. fish
   A very distinguished gentlemen who lives in the ocean. he offers you a seat. you decide to sit and chat with him. he rambles on and on about the most random things and he never runs out of things to talk about. It honestly drives you insane. (neutral ending)
