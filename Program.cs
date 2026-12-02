@@ -17,7 +17,7 @@ void Intro()
         // go to main loop
     }    
     else
-        Console.WriteLine("Exit message"); // put something better here
+        Console.WriteLine("You'd rather keep dreaming... I see. You can't stay here forever, you gotta wake up at some point...");
 }
 
 bool PlayerInput()
@@ -25,7 +25,7 @@ bool PlayerInput()
     string input = Console.ReadLine();
     while (input.ToLower() != "y" && input.ToLower() != "n")
     {
-        Console.WriteLine("That answer did not work. Try again"); // put something better here
+        Console.WriteLine("Neither? That is not an option, silly. Try again!");
         input = Console.ReadLine();
     }
     if (input.ToLower() == "y")
