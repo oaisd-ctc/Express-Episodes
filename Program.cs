@@ -32,3 +32,30 @@ bool PlayerInput()
         return true; // returns true if input is "y" or "Y"
     return false; // returns false if input is "n" or "N"
 }
+
+string Train()
+{
+    Console.WriteLine("Are you ready to leave the train? This could be your new start. Leave the train (y), or stay on (n)?");
+    string input = Console.ReadLine();
+    while (input.ToLower() != "y" && input.ToLower() != "n")
+    {
+        Console.WriteLine("Hmm... that doesnt seem right. Try again.");
+        input = Console.ReadLine();
+    }
+    return input;
+}
+
+bool gameActive = true;
+while (gameActive)
+{
+    string answer = Train();
+    if (answer == "y")
+    {
+        //visit scene    
+    }
+    else if (answer == "n")
+    {
+        //train continues to next stop
+    }
+    
+}
