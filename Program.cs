@@ -1,9 +1,9 @@
 ﻿
 string Train()
 {
-    Console.WriteLine("Are you ready to leave the train? This could be your new start. Leave the train (y), Stay on (n), or Exit the game (e)?");
+    Console.WriteLine("Are you ready to leave the train? This could be your new start. Leave the train (y), or stay on (n)?");
     string input = Console.ReadLine();
-    while (input != "y" && input != "n" && input != "e")
+    while (input.ToLower() != "y" && input.ToLower() != "n")
     {
         Console.WriteLine("Hmm... that doesnt seem right. Try again.");
         input = Console.ReadLine();
@@ -23,14 +23,9 @@ while (gameActive)
     {
         //train continues to next stop
     }
-    else if (answer == "e")
-    {
-        gameActive = false;
-        continue;
-    }
     
 }
-﻿Console.WriteLine("============ Welcome aboard the train! ============");
+Console.WriteLine("============ Welcome aboard the train! ============");
 Console.WriteLine("Ready to wake up?");
 Console.WriteLine("Y/N");
 // read user input
