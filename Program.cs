@@ -1,11 +1,11 @@
 ﻿
 string Train()
 {
-    Console.WriteLine("Would you like to leave the train (y), stay on (n), or exit the game (e)?");
+    Console.WriteLine("Are you ready to leave the train? This could be your new start. Leave the train (y), Stay on (n), or Exit the game (e)?");
     string input = Console.ReadLine();
     while (input != "y" && input != "n" && input != "e")
     {
-        Console.WriteLine("input failed try again");
+        Console.WriteLine("Hmm... that doesnt seem right. Try again.");
         input = Console.ReadLine();
     }
     return input;
