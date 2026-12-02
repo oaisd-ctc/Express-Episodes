@@ -25,7 +25,7 @@ bool PlayerInput()
     string input = Console.ReadLine();
     while (input.ToLower() != "y" && input.ToLower() != "n")
     {
-        Console.WriteLine("That answer did not work. Try again");
+        Console.WriteLine("That answer did not work. Try again"); // put something better here
         input = Console.ReadLine();
     }
     if (input.ToLower() == "y")
