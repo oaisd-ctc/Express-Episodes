@@ -1,170 +1,231 @@
-﻿// ================================= //
-// ================================= //
+﻿void AbandonedCity()
+{
+    // ================================= //
+    // ================================= //
 
-// Abandoned City
-// 3 Endings
+    // Abandoned City
+    // 3 Endings
 
-// ================================= //
-// ================================= //
-// Start
-Console.WriteLine("As you trip off the train, you see a destroyed and abandoned city.");
-Console.WriteLine("You look around for any sign of life.");
-Console.WriteLine("In the distance, you see a bright light right in the middle of town square.");
-Console.WriteLine("");
-Console.WriteLine("Check out the light?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then go check the light
-// if N, then go search somewhere else
+    // ================================= //
+    // ================================= //
+    // Start
+    Console.WriteLine("As you trip off the train, you see a destroyed and abandoned city.");
+    Console.WriteLine("You look around for any sign of life.");
+    Console.WriteLine("In the distance, you see a bright light right in the middle of town square.");
+    Console.WriteLine("");
+    Console.WriteLine("Check out the light?");
+    Console.WriteLine("Y/N");
+    // read user input
+    // if Y, then go check the light
+    // if N, then go search somewhere else
+    bool checkLight = YesOrNo();
+    if (checkLight)
+    {
+        Light();
+    }
+    else
+    {
+        
+    }
+    
+    void Light()
+    {
+        // Light
+        Console.WriteLine("You decide to go for the light!");
+        Console.WriteLine("On your right, you see an store with snacks.");
+        Console.WriteLine("");
+        Console.WriteLine("Check out the light or get some snacks?");
+        Console.WriteLine("C/S");
+        // read user input
+        // if C, then go check the light (Light 2)
+        // if S, then go for the snacks (Right)
+        bool lightOverSnacks = YesOrNo();
+        if (lightOverSnacks)
+        {
+            Light2();
+        }
+        else
+        {
+            Right();
+        }
+    }
+    
+    void Light2()
+    {
+        // Light 2
+        Console.WriteLine("As you trip off the train, you see a destroyed and abandoned city.");
+        Console.WriteLine("You seem closer to the bright light.");
+        Console.WriteLine("You wonder if there is anyone over there.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue to the light?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then go check the light (Light 3)
+        // if N, then go search somewhere else (Middle)
+        bool continueLight = YesOrNo();
+        if (continueLight)
+        {
+            Light3();
+        }
+        else
+        {
+            Middle();
+        }
+    }
 
-// --------------------------------- //
+    void Right()
+    {
+        // Right
+        Console.WriteLine(".");
+        Console.WriteLine("You look around for any sign of life.");
+        Console.WriteLine("In the distance, you see a bright light.");
+        Console.WriteLine("");
+        Console.WriteLine("Check out the light?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then go check the light ()
+        // if N, then go search somewhere else ()
+    }
 
-// Light
-Console.WriteLine("You decide to go for the light!");
-Console.WriteLine("On your right, you see an store with snacks.");
-Console.WriteLine("");
-Console.WriteLine("Check out the light or get some snacks?");
-Console.WriteLine("C/S");
-// read user input
-// if C, then go check the light (Light 2)
-// if S, then go for the snacks (Right)
+    void Snacks()
+    {
+        // Snacks
+        Console.WriteLine("You find a place full of snacks!");
+        Console.WriteLine("You take as many as possible just in case you get hungry later.");
+        Console.WriteLine("In the distance, you see what looks to be a safe house!");
+        Console.WriteLine("");
+        Console.WriteLine("Check out the safe house?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then go check the safe house (Safe House)
+        // if N, then go search somewhere else (Middle)
+    }
 
-// --------------------------------- //
+    void Light3()
+    {
+        // Light 3
+        Console.WriteLine("As you trip off the train, you see a destroyed and abandoned city.");
+        Console.WriteLine("You look around for any sign of life.");
+        Console.WriteLine("You are finaly almost at the light!");
+        Console.WriteLine("");
+        Console.WriteLine("Check out the light?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then go check the light (Light?)
+        // if N, then go search somewhere else (Safe House)
+        bool lightQ = YesOrNo();
+        if (lightQ)
+    }
 
-// Light 2
-Console.WriteLine("As you trip off the train, you see a destroyed and abandoned city.");
-Console.WriteLine("You seem closer to the bright light.");
-Console.WriteLine("You wonder if there is anyone over there.");
-Console.WriteLine("");
-Console.WriteLine("Continue to the light?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then go check the light (Light 3)
-// if N, then go search somewhere else (Middle)
+    void Middle()
+    {
+        // Middle
+        Console.WriteLine("Infront of you stands a locked door.");
+        Console.WriteLine("With enough force, you might be able to break it down.");
+        Console.WriteLine("");
+        Console.WriteLine("Try to break it down?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then break it down (Hurt)
+        // if N, then go somewhere else (Safe House)
+    }
 
-// Right
-Console.WriteLine(".");
-Console.WriteLine("You look around for any sign of life.");
-Console.WriteLine("In the distance, you see a bright light.");
-Console.WriteLine("");
-Console.WriteLine("Check out the light?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then go check the light ()
-// if N, then go search somewhere else ()
+    void Hurt()
+    {
+        // Hurt
+        Console.WriteLine("You try and ram into the door by yourself and end up getting hurt!");
+        Console.WriteLine("In the distance, you see what looks to be a safe house!");
+        Console.WriteLine("");
+        Console.WriteLine("Go to the safe house?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then go to the safe house (Safe House When Hurt)
+        // if N, then don't (Death)
+    }
 
-// Snacks
-Console.WriteLine("You find a place full of snacks!");
-Console.WriteLine("You take as many as possible just in case you get hungry later.");
-Console.WriteLine("In the distance, you see what looks to be a safe house!");
-Console.WriteLine("");
-Console.WriteLine("Check out the safe house?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then go check the safe house (Safe House)
-// if N, then go search somewhere else (Middle)
+    void SafeHouse()
+    {
+        // Safe House
+        Console.WriteLine("You decide to go what looks to be a safe house.");
+        Console.WriteLine("Sadly, there are no people here...");
+        Console.WriteLine("");
+        Console.WriteLine("Look harder?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then break it down (Look)
+        // if N, then don't (Lonely)
+    }
 
-// --------------------------------- //
+    void SafeHouseWhenHurt()
+    {
+        // Safe House When Hurt
+        Console.WriteLine("You decide to go what looks to be a safe house.");
+        Console.WriteLine("Inside you find some stuff to patch up with.");
+        Console.WriteLine("Sadly, there are no people here...");
+        Console.WriteLine("");
+        Console.WriteLine("Look harder?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then break it down (Look)
+        // if N, then don't (Lonely)
+    }
 
-// Light 3
-Console.WriteLine("As you trip off the train, you see a destroyed and abandoned city.");
-Console.WriteLine("You look around for any sign of life.");
-Console.WriteLine("You are finaly almost at the light!");
-Console.WriteLine("");
-Console.WriteLine("Check out the light?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then go check the light (Light?)
-// if N, then go search somewhere else (Safe House)
+    void FalseHope()
+    {
+        // Light?
+        Console.WriteLine("By the time you make it, the day has long been over");
+        Console.WriteLine("You see what was making the bright light.");
+        Console.WriteLine("It was a dying street light that is slowly flickering out.");
+        Console.WriteLine("...");
+        Console.WriteLine("You look around for any sign of life.");
+        Console.WriteLine("");
+        Console.WriteLine("However, no one is here.");
+        Console.WriteLine("You call out to see if anyone is here.");
+        Console.WriteLine("");
+        Console.WriteLine("No one hears your call.");
+        Console.WriteLine("");
+        Console.WriteLine("Ending 1: False Hope");
+    }
 
-// Middle
-Console.WriteLine("Infront of you stands a locked door.");
-Console.WriteLine("With enough force, you might be able to break it down.");
-Console.WriteLine("");
-Console.WriteLine("Try to break it down?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then break it down (Hurt)
-// if N, then go somewhere else (Safe House)
+    void Look()
+    {
+        // Look
+        Console.WriteLine("You decide to just look harder.");
+        Console.WriteLine("Sadly, there are no people anywhere...");
+        Console.WriteLine("");
+        Console.WriteLine("Look harder?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then break it down (Look)
+        // if N, then don't (Lonely)
+    }
 
-// --------------------------------- //
+    void Lonely()
+    {
+        // Lonely
+        Console.WriteLine("You decide to give up.");
+        Console.WriteLine("You accept that there is no one here.");
+        Console.WriteLine("When you go back to the staion, you notice that it has collapsed in on itself.");
+        Console.WriteLine("");
+        Console.WriteLine("You relize you are traped here...");
+        Console.WriteLine("");
+        Console.WriteLine("Forever.");
+        Console.WriteLine("");
+        Console.WriteLine("Ending 2: Lonely");
+    }    
 
-// Hurt
-Console.WriteLine("You try and ram into the door by yourself and end up getting hurt!");
-Console.WriteLine("In the distance, you see what looks to be a safe house!");
-Console.WriteLine("");
-Console.WriteLine("Go to the safe house?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then go to the safe house (Safe House When Hurt)
-// if N, then don't (Death)
-
-// Safe House
-Console.WriteLine("You decide to go what looks to be a safe house.");
-Console.WriteLine("Sadly, there are no people here...");
-Console.WriteLine("");
-Console.WriteLine("Look harder?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then break it down (Look)
-// if N, then don't (Lonely)
-
-// Safe House When Hurt
-Console.WriteLine("You decide to go what looks to be a safe house.");
-Console.WriteLine("Inside you find some stuff to patch up with.");
-Console.WriteLine("Sadly, there are no people here...");
-Console.WriteLine("");
-Console.WriteLine("Look harder?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then break it down (Look)
-// if N, then don't (Lonely)
-
-// Light?
-Console.WriteLine("By the time you make it, the day has long been over");
-Console.WriteLine("You see what was making the bright light.");
-Console.WriteLine("It was a dying street light that is slowly flickering out.");
-Console.WriteLine("...");
-Console.WriteLine("You look around for any sign of life.");
-Console.WriteLine("");
-Console.WriteLine("However, no one is here.");
-Console.WriteLine("You call out to see if anyone is here.");
-Console.WriteLine("");
-Console.WriteLine("No one hears your call.");
-Console.WriteLine("");
-Console.WriteLine("Ending 1: False Hope");
-
-// --------------------------------- //
-
-// Look
-Console.WriteLine("You decide to just look harder.");
-Console.WriteLine("Sadly, there are no people anywhere...");
-Console.WriteLine("");
-Console.WriteLine("Look harder?");
-Console.WriteLine("Y/N");
-// read user input
-// if Y, then break it down (Look)
-// if N, then don't (Lonely)
-
-// Lonely
-Console.WriteLine("You decide to give up.");
-Console.WriteLine("You accept that there is no one here.");
-Console.WriteLine("When you go back to the staion, you notice that it has collapsed in on itself.");
-Console.WriteLine("");
-Console.WriteLine("You relize you are traped here...");
-Console.WriteLine("");
-Console.WriteLine("Forever.");
-Console.WriteLine("");
-Console.WriteLine("Ending 2: Lonely");
-
-// Death
-Console.WriteLine("You decide to give up.");
-Console.WriteLine("In the distance, you think you see someone walking twords you.");
-Console.WriteLine("maybe it's an illusion");
-Console.WriteLine("");
-Console.WriteLine("but you will never get to know...");
-Console.WriteLine("");
-Console.WriteLine("Ending 3: Death");
+    void Death()
+    {
+        // Death
+        Console.WriteLine("You decide to give up.");
+        Console.WriteLine("In the distance, you think you see someone walking twords you.");
+        Console.WriteLine("maybe it's an illusion");
+        Console.WriteLine("");
+        Console.WriteLine("but you will never get to know...");
+        Console.WriteLine("");
+        Console.WriteLine("Ending 3: Death");
+    }
+}
 // ================================= //
 // ================================= //
 
