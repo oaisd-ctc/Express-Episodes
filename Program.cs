@@ -25,20 +25,42 @@ void Intro()
     }
 }
 
+int[] scenes = [1,2,3];
+scenes.Shuffle();
+int scene = scenes.Length;
+int scenesSkipped = 0;
+
 while (gameActive) // main loop
 {
+    if (scenesSkipped < scenes.Length && scene >= 1)
+    {
+        scene -= 1;
+    }
+    else if (scenesSkipped == scenes.Length)
+    {
+        StayedEnding();
+        gameActive = false;
+        continue;
+    }
+    else
+    {
+        Console.WriteLine("Ending");
+        gameActive = false;
+        continue;
+        // other ending
+    }
     // check available scenes
     Console.WriteLine("Are you ready to leave the train? This could be your new start. Leave the train (y), or stay on (n)?");
     bool leaveTrain = YesOrNo();
     if (leaveTrain == true)
     {
         Console.WriteLine("Visit scene");
-        //visit scene    
+        // visit scene
     }
     else if (leaveTrain == false)
     {
         Console.WriteLine("Train continues to next stop");
-        //train continues to next stop
+        scenesSkipped += 1;
     }
     
 }
