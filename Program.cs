@@ -28,8 +28,8 @@ void Intro()
 int[] scenes = [1,2,3]; // add a number here if you add a new scene
 Random.Shared.Shuffle(scenes); // this randomizes the order of scenes
 
-int nextScene = scenes.Length; // this sets the current scene to the size of the scenes array
-int currentScene = 0;
+int nextScene = scenes.Length; // this sets the next scene to the size of the scenes array
+int currentScene = 0; 
 int scenesSkipped = 0; // this tracking how many times the player does not exit the train, for the stayed ending
 
 while (gameActive) // main loop
