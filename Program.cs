@@ -25,23 +25,64 @@ void Intro()
     }
 }
 
+int[] scenes = [1,2,3]; // add a number here if you add a new scene
+Random.Shared.Shuffle(scenes); // this randomizes the order of scenes
+
+int nextScene = scenes.Length; // this sets the next scene to the size of the scenes array
+int currentScene = 0; 
+int scenesSkipped = 0; // this tracking how many times the player does not exit the train, for the stayed ending
+
 while (gameActive) // main loop
 {
-    // check available scenes
+    if (scenesSkipped < scenes.Length && nextScene >= 1) // if the player has not skipped all available scenes, and the current scene is not less than 1 (for the next step)
+    {
+        nextScene -= 1;
+        currentScene = scenes[nextScene]; // sets the current scene to the next scene in the order. If it was 0 in the last step it would be -1 now and would try to reach a scene that doesn't exist
+    }
+    else if (scenesSkipped == scenes.Length) // if the player has skipped all scenes run the stayed ending
+    {
+        StayedEnding();
+        gameActive = false;
+        continue;
+    }
+    else // if the game is out of scenes to visit
+    {
+        Console.WriteLine("Ending");
+        gameActive = false;
+        continue;
+        // other ending
+    }
+
     Console.WriteLine("Are you ready to leave the train? This could be your new start. Leave the train (y), or stay on (n)?");
     bool leaveTrain = YesOrNo();
     if (leaveTrain == true)
-    {
+    { // to make the scene visitable add an else if statement here and ask if the scene is the new scene that was added to the scenes array (for example 4)
         Console.WriteLine("Visit scene");
-        //visit scene    
+        if (currentScene == 1)
+        { // Add a function here that runs the scene
+            Console.WriteLine("scene 1");
+            // visit scene 1. 
+        }
+        else if (currentScene == 2)
+        {
+            // visit scene 2
+            Console.WriteLine("scene 2");
+        }
+        else if (currentScene == 3)
+        {
+            Console.WriteLine("scene 3");
+            // visit scene 3
+        }
+
     }
-    else if (leaveTrain == false)
+    else if (leaveTrain == false) // if the player stays on the train
     {
         Console.WriteLine("Train continues to next stop");
-        //train continues to next stop
+        scenesSkipped += 1;
     }
     
 }
+
 
 bool YesOrNo() // ask the player a yes or no question. Ask the question in the console before using the function. returns true for yes "y", and false for no "n".
 {
