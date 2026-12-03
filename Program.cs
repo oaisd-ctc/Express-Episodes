@@ -55,7 +55,14 @@ while (gameActive) // main loop
     if (leaveTrain == true)
     {
         Console.WriteLine("Visit scene");
-        // visit scene
+        if (scene == 1)
+        {
+            // visit scene 1
+        }
+        else if (scene == 2)
+        {
+            // visit scene 2
+        }
     }
     else if (leaveTrain == false)
     {
