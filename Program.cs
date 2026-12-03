@@ -406,13 +406,11 @@ Console.WriteLine("Y/N");
 // --------------------------------- //
 
 // Upstairs
-Console.WriteLine("You try and look for a way out.");
-Console.WriteLine("There are none.");
-Console.WriteLine("The door is gone.");
-Console.WriteLine("Even the station disapered without a trase.");
+Console.WriteLine("You go upstairs to gt away from the odd situation.");
+Console.WriteLine("Twisting and turning in your bed, you try to calm your mind and go to sleep.");
 Console.WriteLine("");
-Console.WriteLine("Continue waiting?");
-Console.WriteLine("Y");
+Console.WriteLine("Go to bed?");
+Console.WriteLine("Y/N");
 // read user input
 // if Y, then go to bed (Bed)
 // if N, then don't go to bed (Awake)
@@ -429,7 +427,7 @@ Console.WriteLine("Ending 6: New Family");
 
 // Bed
 Console.WriteLine("You decide the best thing to do for now is to go to bed.");
-Console.WriteLine("You Slowly drift off to sleep...");
+Console.WriteLine("Somehow, you slowly drift off to sleep...");
 Console.WriteLine("");
 Console.WriteLine("You wake up in a cold sweat.");
 Console.WriteLine("You have a really bad feeling about this place...");
@@ -471,9 +469,9 @@ Console.WriteLine("Y/N");
 
 // House
 Console.WriteLine("You decide to swim over to the house.");
-Console.WriteLine("Inside you find a fish siting at a table.");
+Console.WriteLine("Inside, you find a fish siting at a table.");
 Console.WriteLine("You decide to approch the fish.");
-Console.WriteLine(" As you swim twords the table the fish greets you with a 'How do you do?'");
+Console.WriteLine("As you swim twords the table the fish greets you with a 'How do you do?'");
 Console.WriteLine("");
 Console.WriteLine("Good or Bad?");
 Console.WriteLine("G/B");
@@ -483,7 +481,7 @@ Console.WriteLine("G/B");
 
 // really
 Console.WriteLine("come on");
-Console.WriteLine("you gotta go");
+Console.WriteLine("you gotta go to the house");
 Console.WriteLine("");
 Console.WriteLine("Go to the house?");
 Console.WriteLine("Y");
@@ -493,22 +491,22 @@ Console.WriteLine("Y");
 // --------------------------------- //
 
 // Good
-Console.WriteLine("You decide to swim over to the house.");
-Console.WriteLine("Inside you find a fish siting at a table.");
-Console.WriteLine("You decide to approch the fish.");
-Console.WriteLine(" As you swim twords the table the fish greets you with a 'How do you do?'");
-Console.WriteLine("");
-Console.WriteLine("Good or Bad?");
-Console.WriteLine("G/B");
-// read user input
-// if G, then you are feeling good! (Good)
-// if B, then you are feeling bad :( (Bad)
-
-// Bad
-Console.WriteLine("'I'm so sorry to hear that.' the fish says, 'would a cup tea cheer you up?'");
+Console.WriteLine("'That's just great to hear!' the fish says, 'Let's celebrate over a nice cup tea!'");
 Console.WriteLine("You decide to sit down and take a break.");
 Console.WriteLine("");
-Console.WriteLine("After a while the sun goes down and the last train starts to approch.");
+Console.WriteLine("After a while, the sun goes down and the last train starts to approch.");
+Console.WriteLine("");
+Console.WriteLine("Go to the train or stay the night?");
+Console.WriteLine("T,S");
+// read user input
+// if T, then go back to the train (Leave)
+// if S, then go stay the night (Staying Over)
+
+// Bad
+Console.WriteLine("'I'm so sorry to hear that.' the fish says, 'Would a cup tea cheer you up?'");
+Console.WriteLine("You decide to sit down and take a break.");
+Console.WriteLine("");
+Console.WriteLine("After a while, the sun goes down and the last train starts to approch.");
 Console.WriteLine("");
 Console.WriteLine("Go to the train or stay the night?");
 Console.WriteLine("T,S");
@@ -520,7 +518,7 @@ Console.WriteLine("T,S");
 
 // Leave
 Console.WriteLine("You decide to swim back to the train.");
-Console.WriteLine("As a thank you gift, the fish gave you a star shaped hair clip!");
+Console.WriteLine("As a thank you gift, the fish gave you a starfish shaped hair clip!");
 Console.WriteLine("");
 Console.WriteLine("Time to go?");
 Console.WriteLine("Y");
@@ -528,7 +526,7 @@ Console.WriteLine("Y");
 // if Y, then it's time to get on the train! (go to next pace)
 
 // Stay
-Console.WriteLine("Asthe last train passes by, you decide to stay the night here.");
+Console.WriteLine("As the last train passes by, you decide to stay the night here.");
 Console.WriteLine("You and the fish stay up late talking about your journey here and what brought him here.");
 Console.WriteLine("");
 Console.WriteLine("As he rambles on and on, you start to feel yourself drift off to sleep.");
