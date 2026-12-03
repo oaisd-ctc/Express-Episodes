@@ -25,7 +25,7 @@
     }
     else
     {
-        
+        // I don't know what goes here
     }
     
     void Light()
@@ -46,7 +46,7 @@
         }
         else
         {
-            Right();
+            Right(); // This isn't meant to be snacks?
         }
     }
     
@@ -85,6 +85,15 @@
         // read user input
         // if Y, then go check the light ()
         // if N, then go search somewhere else ()
+        bool checkLight = YesOrNo();
+        if (checkLight)
+        {
+            Light();
+        }
+        else
+        {
+            // I don't know what goes here
+        }
     }
 
     void Snacks()
@@ -99,6 +108,15 @@
         // read user input
         // if Y, then go check the safe house (Safe House)
         // if N, then go search somewhere else (Middle)
+        bool checkSafeHouse = YesOrNo();
+        if (checkSafeHouse)
+        {
+            SafeHouse();
+        }
+        else
+        {
+            Middle();
+        }
     }
 
     void Light3()
@@ -115,6 +133,13 @@
         // if N, then go search somewhere else (Safe House)
         bool lightQ = YesOrNo();
         if (lightQ)
+        {
+            FalseHope(); // If this is the wrong path let me know
+        }
+        else
+        {
+            SafeHouse();
+        }
     }
 
     void Middle()
@@ -128,6 +153,15 @@
         // read user input
         // if Y, then break it down (Hurt)
         // if N, then go somewhere else (Safe House)
+        bool breakDoor = YesOrNo();
+        if (breakDoor)
+        {
+            Hurt();
+        }
+        else
+        {
+            SafeHouse();
+        }
     }
 
     void Hurt()
@@ -141,6 +175,15 @@
         // read user input
         // if Y, then go to the safe house (Safe House When Hurt)
         // if N, then don't (Death)
+        bool safeHouse = YesOrNo();
+        if (safeHouse)
+        {
+            SafeHouseWhenHurt();
+        }
+        else
+        {
+            Death();
+        }
     }
 
     void SafeHouse()
@@ -154,6 +197,15 @@
         // read user input
         // if Y, then break it down (Look)
         // if N, then don't (Lonely)
+        bool lookHarder = YesOrNo();
+        if (lookHarder)
+        {
+            Look();
+        }
+        else
+        {
+            Lonely();
+        }
     }
 
     void SafeHouseWhenHurt()
@@ -168,6 +220,15 @@
         // read user input
         // if Y, then break it down (Look)
         // if N, then don't (Lonely)
+        bool lookHarder = YesOrNo();
+        if (lookHarder)
+        {
+            Look();
+        }
+        else
+        {
+            Lonely();
+        }
     }
 
     void FalseHope()
@@ -198,6 +259,15 @@
         // read user input
         // if Y, then break it down (Look)
         // if N, then don't (Lonely)
+        bool lookHarder = YesOrNo();
+        if (lookHarder)
+        {
+            Look();
+        }
+        else
+        {
+            Lonely();
+        }
     }
 
     void Lonely()
