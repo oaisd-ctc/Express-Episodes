@@ -726,7 +726,7 @@ while (gameActive) // main loop
         Console.WriteLine("Visit scene");
         if (currentScene == 1)
         { // Add a function here that runs the scene
-            Console.WriteLine("scene 1");
+            AbandonedCity();
             // visit scene 1. 
         }
         else if (currentScene == 2)
