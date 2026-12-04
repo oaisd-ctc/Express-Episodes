@@ -782,7 +782,7 @@ while (gameActive) // main loop
     }
     else // if the game is out of scenes to visit
     {
-        Console.WriteLine("Ending");
+        
         gameActive = false;
         continue;
         // other ending
@@ -795,7 +795,6 @@ while (gameActive) // main loop
     bool leaveTrain = YesOrNo();
     if (leaveTrain == true)
     { // to make the scene visitable add an else if statement here and ask if the scene is the new scene that was added to the scenes array (for example 4)
-        Console.WriteLine("Visit scene");
         if (currentScene == 1)
         { // Add a function here that runs the scene
             AbandonedCity();
