@@ -1,6 +1,6 @@
 Welcome aboard the train!
 
--
+---
 Hello, friend! You've been asleep on this train for a while, glad you finally woke up!
 Occasionally, this train will stop and you must decide if you'd like to get off the train or stay on the train.
 If you decide to leave, Where will you end up? what will happen to you?
