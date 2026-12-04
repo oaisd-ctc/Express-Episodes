@@ -268,7 +268,7 @@
         bool look = YesOrNo();
         if (look)
         {
-            Look();
+            Light3();
         }
         else
         {
