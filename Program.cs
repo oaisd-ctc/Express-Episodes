@@ -308,253 +308,422 @@
         // ================================= //
     }
 }
-// // Empty Room
-// // 2 Endings
 
-// // ================================= //
-// // ================================= //
-// // Start
-// Console.WriteLine("When you get off the train, you are met with an empty waiting room.");
-// Console.WriteLine("Theres a few chairs in the center of the room and a singular bright light.");
-// Console.WriteLine("As you look around, you notice a door.");
-// Console.WriteLine("You attempt to open it, but it's locked. who coulda guessed that?");
-// Console.WriteLine("You also notice some snacks on a table...");
-// Console.WriteLine("");
-// Console.WriteLine("You're only options are to wait for something... or get a snack.");
-// Console.WriteLine("What do you want to do first?");
-// Console.WriteLine("W/F");
-// // read user input
-// // if W, then continue to wait
-// // if F, then go get some Food
+void EmptyRoom()
+{
+    // Empty Room
+    // 2 Endings
 
-// // --------------------------------- //
-
-// // Waiting
-// Console.WriteLine("You settle into a random chair and... wait.");
-// Console.WriteLine("You stare at seemingly nothing as you wait.");
-// Console.WriteLine("It's quiet. So quiet, you can even hear the ticking of a clock that you didn't notice before.");
-// Console.WriteLine("Was it always there?");
-// Console.WriteLine("Maybe there might be something more to look at in here.");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting or look around the room?");
-// Console.WriteLine("Y/N");
-// // read user input
-// // if Y, then continue to wait (Waiting 2)
-// // if N, then start looking around (Food)
-
-// // Back to Waiting 
-// Console.WriteLine("You stare at seemingly nothing as you wait.");
-// Console.WriteLine("You look back at the clock on the wall, but when you read it you cant seem to tell the time.");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting?");
-// Console.WriteLine("Y/N");
-// // read user input
-// // if Y, then continue to wait (Back to Waiting 2)
-// // if N, then start looking around (Escape)
+    // ================================= //
+    // ================================= //
+    // Start
+    Console.WriteLine("When you get off the train, you are met with an empty waiting room.");
+    Console.WriteLine("Theres a few chairs in the center of the room and a singular bright light.");
+    Console.WriteLine("As you look around, you notice a door.");
+    Console.WriteLine("You attempt to open it, but it's locked. who coulda guessed that?");
+    Console.WriteLine("You also notice some snacks on a table...");
+    Console.WriteLine("");
+    Console.WriteLine("You're only options are to wait for something... or get a snack.");
+    Console.WriteLine("What do you want to do first?");
+    Console.WriteLine("Wait (y), or get food (n)");
+    // read user input
+    // if W, then continue to wait
+    // if F, then go get some Food
+    bool wait = YesOrNo();
+    if (wait)
+    {
+        Waiting();
+    }
+    else
+    {
+        Food();
+    }
+    // --------------------------------- //
 
 
-// // Food
-// Console.WriteLine("On a nearby table there are a few snacks.");
-// Console.WriteLine("Apples, cookies and milk lay on the table for your enjoyment.");
-// Console.WriteLine("You wonder if they were left out for specifically you or not.");
-// Console.WriteLine("Someone must have expected somebody to find this place.");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting or look around the room?");
-// Console.WriteLine("Y/N");
-// // read user input
-// // if Y, then continue to wait (Waiting 2)
-// // if N, then start looking around (Door)
 
-// // --------------------------------- //
+    void Waiting()
+    {    
+        // Waiting
+        Console.WriteLine("You settle into a random chair and... wait.");
+        Console.WriteLine("You stare at seemingly nothing as you wait.");
+        Console.WriteLine("It's quiet. So quiet, you can even hear the ticking of a clock that you didn't notice before.");
+        Console.WriteLine("Was it always there?");
+        Console.WriteLine("Maybe there might be something more to look at in here.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting (y) or look around the room? (n)");
+        // read user input
+        // if Y, then continue to wait (Waiting 2)
+        // if N, then start looking around (Food)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            Waiting2();
+        }
+        else
+        {
+            Food();
+        }
+    }
 
-// // Waiting 2
-// Console.WriteLine("You stare at seemingly nothing as you wait.");
-// Console.WriteLine("Even as the train comes back to your station, you aren't sure if you should get back on just yet...");
-// Console.WriteLine("You feel as if you need to stay. It's an odd feeling.");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting or go back on the train?");
-// Console.WriteLine("W/T");
-// // read user input
-// // if W, then continue to wait (Waiting 3)
-// // if T, then go back on to the train (go to next place)
+    void BackWaiting()
+    {
+        // Back to Waiting 
+        Console.WriteLine("You stare at seemingly nothing as you wait.");
+        Console.WriteLine("You look back at the clock on the wall, but when you read it you cant seem to tell the time.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then continue to wait (Back to Waiting 2)
+        // if N, then start looking around (Escape)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            BackWaiting2();
+        }
+        else
+        {
+            Escape();
+        }
+    }
 
-// // Back to Waiting 2
-// Console.WriteLine("You stare at seemingly nothing as you wait.");
-// Console.WriteLine("Even as the train comes back to your station, you aren't sure if you should get back on just yet...");
-// Console.WriteLine("You feel as if you need to stay. It's an odd feeling.");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting?");
-// Console.WriteLine("Y/N");
-// // read user input
-// // if Y, then continue to wait (Back to Waiting 3)
-// // if N, then start looking around (Escape)
+    void Food()
+    {
+        // Food
+        Console.WriteLine("On a nearby table there are a few snacks.");
+        Console.WriteLine("Apples, cookies and milk lay on the table for your enjoyment.");
+        Console.WriteLine("You wonder if they were left out for specifically you or not.");
+        Console.WriteLine("Someone must have expected somebody to find this place.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting (y) or look around the room? (n)");
+        // read user input
+        // if Y, then continue to wait (Waiting 2)
+        // if N, then start looking around (Door)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            Waiting2();
+        }
+        else
+        {
+            Door();
+        }
+        // --------------------------------- //
+    }
 
-// // Door
-// Console.WriteLine("You start looking around.");
-// Console.WriteLine("You look back at the door from earlier");
-// Console.WriteLine("Maybe you could find a key...");
-// Console.WriteLine("Hmm, You could probably break it down too.");
-// Console.WriteLine("");
-// Console.WriteLine("Look for the key or break in?");
-// Console.WriteLine("L/B");
-// // read user input
-// // if L, then look for the key (Key)
-// // if B, then try and break in (Break)
+    void Waiting2()
+    {
+        // Waiting 2
+        Console.WriteLine("You stare at seemingly nothing as you wait.");
+        Console.WriteLine("Even as the train comes back to your station, you aren't sure if you should get back on just yet...");
+        Console.WriteLine("You feel as if you need to stay. It's an odd feeling.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting (y), or go back on the train? (n)");
+        // read user input
+        // if W, then continue to wait (Waiting 3)
+        // if T, then go back on to the train (go to next place)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            Waiting3();
+        }
+        else
+        {
+            Console.WriteLine("You're back on the train.");
+        }
+    }
 
-// // --------------------------------- //
+    void BackWaiting2()
+    {
+        // Back to Waiting 2
+        Console.WriteLine("You stare at seemingly nothing as you wait.");
+        Console.WriteLine("Even as the train comes back to your station, you aren't sure if you should get back on just yet...");
+        Console.WriteLine("You feel as if you need to stay. It's an odd feeling.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then continue to wait (Back to Waiting 3)
+        // if N, then start looking around (Escape)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            Waiting3();
+        }
+        else
+        {
+            Escape();
+        }
+    }
 
-// // Key
-// Console.WriteLine("You look up at the clock, then at the table.");
-// Console.WriteLine("How odd, it feels like the objects in the room are getting blurry...");
-// Console.WriteLine("You wonder to yourself where to look...");
-// Console.WriteLine("");
-// Console.WriteLine("Clock or Rug?");
-// Console.WriteLine("C/R");
-// // read user input
-// // if C, then check the clock (Clock)
-// // if T, then check the rug (Rug)
+    void Door()
+    {
+        // Door
+        Console.WriteLine("You start looking around.");
+        Console.WriteLine("You look back at the door from earlier");
+        Console.WriteLine("Maybe you could find a key...");
+        Console.WriteLine("Hmm, You could probably break it down too.");
+        Console.WriteLine("");
+        Console.WriteLine("Look for the key (y) or break in? (n)");
+        // read user input
+        // if L, then look for the key (Key)
+        // if B, then try and break in (Break)
+        bool key = YesOrNo();
+        if (key)
+        {
+            Key();
+        }
+        else
+        {
+            Break();
+        }
+        // --------------------------------- //
+    }
 
-// // Break
-// Console.WriteLine("You decide to break it down. You grab one of the chairs");
-// Console.WriteLine("You run at the door with the chair in your hands...");
-// Console.WriteLine("");
-// Console.WriteLine("*WHAM*");
-// Console.WriteLine("");
-// Console.WriteLine("The door falls to the ground, you drop the chair and step into the new room.");
-// Console.WriteLine("You find a... human? No... its attempting to be human...? It's staring at you.");
-// Console.WriteLine("It has no expression. When you try to talk to it... it tilts it head ever so slighty.");
-// Console.WriteLine("");
-// Console.WriteLine("You feel unsettled... you turn back to walk out... only to run into a wall.");
-// Console.WriteLine("What...? did the door just vanish!?");
-// Console.WriteLine("");
-// Console.WriteLine("You look back at the 'human'. It's gone.");
-// Console.WriteLine("...and now instead of being stuck in a waiting room, you are stuck in an empty and dark room with no way out.");
-// Console.WriteLine("You cant even get back on the train anymore. You made the wrong choice. Have fun.");
-// Console.WriteLine("");
-// Console.WriteLine("============ Ending 5: Stuck ============");
+    void Key()
+    {
+        // Key
+        Console.WriteLine("You look up at the clock, then at the table.");
+        Console.WriteLine("How odd, it feels like the objects in the room are getting blurry...");
+        Console.WriteLine("You wonder to yourself where to look...");
+        Console.WriteLine("");
+        Console.WriteLine("Clock (y) or Rug? (n)");;
+        // read user input
+        // if C, then check the clock (Clock)
+        // if T, then check the rug (Rug)
+        bool clock = YesOrNo();
+        if (clock)
+        {
+            Clock();
+        }
+        else
+        {
+            Rug();
+        }
+    }
 
-// // --------------------------------- //
+    void Break()
+    {
+        // Break
+        Console.WriteLine("You decide to break it down. You grab one of the chairs");
+        Console.WriteLine("You run at the door with the chair in your hands...");
+        Console.WriteLine("");
+        Console.WriteLine("*WHAM*");
+        Console.WriteLine("");
+        Console.WriteLine("The door falls to the ground, you drop the chair and step into the new room.");
+        Console.WriteLine("You find a... human? No... its attempting to be human...? It's staring at you.");
+        Console.WriteLine("It has no expression. When you try to talk to it... it tilts it head ever so slighty.");
+        Console.WriteLine("");
+        Console.WriteLine("You feel unsettled... you turn back to walk out... only to run into a wall.");
+        Console.WriteLine("What...? did the door just vanish!?");
+        Console.WriteLine("");
+        Console.WriteLine("You look back at the 'human'. It's gone.");
+        Console.WriteLine("...and now instead of being stuck in a waiting room, you are stuck in an empty and dark room with no way out.");
+        Console.WriteLine("You cant even get back on the train anymore. You made the wrong choice. Have fun.");
+        Console.WriteLine("");
+        Console.WriteLine("============ Ending 5: Stuck ============");
 
-// // Clock
-// Console.WriteLine("You use a chair to reach the clock.");
-// Console.WriteLine("You look behind the clock and find the key!");
-// Console.WriteLine("");
-// Console.WriteLine("You wonder if you're getting too curious...");
-// Console.WriteLine("For all you know, something horrific could be behind that door.");
-// Console.WriteLine("");
-// Console.WriteLine("Use on the door or wait for the train?");
-// Console.WriteLine("D/T");
-// // read user input
-// // if D, then use the key on the door (Door 2)
-// // if T, then wait for the next train (go to next place)
+        // --------------------------------- //
+    }
 
-// // Rug
-// Console.WriteLine("You look under the table and sadly don't find the key.");
-// Console.WriteLine("");
-// Console.WriteLine("Maybe this search is pointless...");
-// Console.WriteLine("");
-// Console.WriteLine("Check the clock or continue waiting?");
-// Console.WriteLine("C/W");
-// // read user input
-// // if C, then check the clock (Clock)
-// // if W, then continue waiting (Back to Waiting)
+    void Clock()
+    {
+        // Clock
+        Console.WriteLine("You use a chair to reach the clock.");
+        Console.WriteLine("You look behind the clock and find the key!");
+        Console.WriteLine("");
+        Console.WriteLine("You wonder if you're getting too curious...");
+        Console.WriteLine("For all you know, something horrific could be behind that door.");
+        Console.WriteLine("");
+        Console.WriteLine("Use on the door (y) or wait for the train? (n)");
+        // read user input
+        // if D, then use the key on the door (Door 2)
+        // if T, then wait for the next train (go to next place)
+        bool door = YesOrNo();
+        if (door)
+        {
+            Door(); // I don't know what door 2 is
+        }
+        else
+        {
+            Console.WriteLine("You're back on the train.");
+        }
+    }
 
-// // --------------------------------- //
+    void Rug()
+    {
+        // Rug
+        Console.WriteLine("You look under the table and sadly don't find the key.");
+        Console.WriteLine("");
+        Console.WriteLine("Maybe this search is pointless...");
+        Console.WriteLine("");
+        Console.WriteLine("Check the clock (y) or continue waiting? (n)");
+        // read user input
+        // if C, then check the clock (Clock)
+        // if W, then continue waiting (Back to Waiting)
+        bool clock = YesOrNo();
+        if (clock)
+        {
+            Clock();
+        }
+        else
+        {
+            BackWaiting();
+        }
+        // --------------------------------- //
+    }
 
-// // Waiting 3
-// Console.WriteLine("You stare at seemingly nothing as you wait.");
-// Console.WriteLine("You try to find a clock on the wall, but when you find it again, the clock is completely blank.");
-// Console.WriteLine("How much time has passed? You genuinely have no clue.");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting or look around the room?");
-// Console.WriteLine("Y/N");
-// // read user input
-// // if Y, then continue to wait (Waiting 4)
-// // if N, then start looking around (Food)
+    void Waiting3()
+    {
+        // Waiting 3
+        Console.WriteLine("You stare at seemingly nothing as you wait.");
+        Console.WriteLine("You try to find a clock on the wall, but when you find it again, the clock is completely blank.");
+        Console.WriteLine("How much time has passed? You genuinely have no clue.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting (y) or look around the room? (n)");
+        // read user input
+        // if Y, then continue to wait (Waiting 4)
+        // if N, then start looking around (Food)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            Waiting4();
+        }
+        else
+        {
+            Food();
+        }
+    }
 
-// // Back to Waiting 3
-// Console.WriteLine("You stare at seemingly nothing as you wait.");
-// Console.WriteLine("You try to find a clock on the wall, but when you find it again, the clock is completely blank.");
-// Console.WriteLine("How much time has passed? You genuinely have no clue.");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting?");
-// Console.WriteLine("Y/N");
-// // read user input
-// // if Y, then continue to wait (Waiting 4)
-// // if N, then start looking around (Escape)
+    void BackWaiting3()
+    {
+        // Back to Waiting 3
+        Console.WriteLine("You stare at seemingly nothing as you wait.");
+        Console.WriteLine("You try to find a clock on the wall, but when you find it again, the clock is completely blank.");
+        Console.WriteLine("How much time has passed? You genuinely have no clue.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then continue to wait (Waiting 4)
+        // if N, then start looking around (Escape)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            Waiting4();
+        }
+        else
+        {
+            Escape();
+        }
+        // --------------------------------- //
+    }
 
-// // --------------------------------- //
+    void Waiting4()
+    {
+        // Waiting 4
+        Console.WriteLine("You stare at seemingly nothing as you wait.");
+        Console.WriteLine("...");
+        Console.WriteLine("...It's so quiet you can hear the ringing in your ears.");
+        Console.WriteLine("");
+        Console.WriteLine("Even as the train returns again, You still feel as if you have to stay... Is there anything truly waiting for you?");
+        Console.WriteLine("You might be waiting for nothing at all.");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting (y) or go back on the train? (n)");
+        // read user input
+        // if W, then continue to wait (Waiting 5)
+        // if T, then go back on to the train (go to next place)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            Waiting5();
+        }
+        else
+        {
+            
+        }
+        // --------------------------------- //
+    }
 
-// // Waiting 4
-// Console.WriteLine("You stare at seemingly nothing as you wait.");
-// Console.WriteLine("...");
-// Console.WriteLine("...It's so quiet you can hear the ringing in your ears.");
-// Console.WriteLine("");
-// Console.WriteLine("Even as the train returns again, You still feel as if you have to stay... Is there anything truly waiting for you?");
-// Console.WriteLine("You might be waiting for nothing at all.");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting or go back on the train?");
-// Console.WriteLine("W/T");
-// // read user input
-// // if W, then continue to wait (Waiting 5)
-// // if T, then go back on to the train (go to next place)
+    void Waiting5()
+    {
+        // Waiting 5
+        Console.WriteLine("You stare at seemingly nothing as you wait.");
+        Console.WriteLine("...");
+        Console.WriteLine("You look at the table that once held snacks, but you notice it's starting to fuse with the floor...");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting?");
+        Console.WriteLine("Y/N");
+        // read user input
+        // if Y, then continue to wait (Waiting 6)
+        // if N, then try to escape (Escape)
+        bool wait = YesOrNo();
+        if (wait)
+        {
+            Waiting6();
+        }
+        else
+        {
+            Escape();
+        }
+        // --------------------------------- //
+    }
 
-// // --------------------------------- //
+    void Escape()
+    {
+        // Escape?
+        Console.WriteLine("You finally get up and try to find a way out.");
+        Console.WriteLine("...But theres nothing.");
+        Console.WriteLine("The door is gone.");
+        Console.WriteLine("Even the train station has now suddenly dissapeared without a trace.");
+        Console.WriteLine("");
+        Console.WriteLine("You have no choice now. This is it. Continue waiting?");
+        Console.WriteLine("(Y)");
+        // read user input
+        // if Y, then continue to wait (Waiting 6)
+        Console.ReadLine();
+        Waiting6();
+    }
 
-// // Waiting 5
-// Console.WriteLine("You stare at seemingly nothing as you wait.");
-// Console.WriteLine("...");
-// Console.WriteLine("You look at the table that once held snacks, but you notice it's starting to fuse with the floor...");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting?");
-// Console.WriteLine("Y/N");
-// // read user input
-// // if Y, then continue to wait (Waiting 6)
-// // if N, then try to escape (Escape)
+    void Waiting6()
+    {
+        // Waiting 6
+        Console.WriteLine("You stare at nothing as you wait.");
+        Console.WriteLine("...");
+        Console.WriteLine("As you continue to wait, everything around you starts to shift in odd ways...");
+        Console.WriteLine("Maybe you've been in here for a little too long...");
+        Console.WriteLine("");
+        Console.WriteLine("Continue waiting.");
+        Console.WriteLine("(Y)");
+        // read user input
+        // if Y, then continue to wait (Waiting 7)
+        Console.ReadLine(); 
+        Waiting7();
+        // --------------------------------- //
+    }
 
-// // --------------------------------- //
+    void Waiting7()
+    {
+        // Waiting 7
+        Console.WriteLine("You stare at nothing as you wait.");
+        Console.WriteLine("Everything is gone now.");
+        Console.WriteLine("The clock on the wall...");
+        Console.WriteLine("");
+        Console.WriteLine("The table...");
+        Console.WriteLine("");
+        Console.WriteLine("The chair that you feel yourself sitting on is no longer there...");
+        Console.WriteLine("");
+        Console.WriteLine("...");
+        Console.WriteLine("");
+        Console.WriteLine("You are gone.");
+        Console.WriteLine("");
+        Console.WriteLine("============ Ending 4: Empty Room ============");
+        // ================================= //
+        // ================================= //
+    }
+}
 
-// // Escape?
-// Console.WriteLine("You finally get up and try to find a way out.");
-// Console.WriteLine("...But theres nothing.");
-// Console.WriteLine("The door is gone.");
-// Console.WriteLine("Even the train station has now suddenly dissapeared without a trace.");
-// Console.WriteLine("");
-// Console.WriteLine("You have no choice now. This is it. Continue waiting?");
-// Console.WriteLine("(Y)");
-// // read user input
-// // if Y, then continue to wait (Waiting 6)
-
-
-// // Waiting 6
-// Console.WriteLine("You stare at nothing as you wait.");
-// Console.WriteLine("...");
-// Console.WriteLine("As you continue to wait, everything around you starts to shift in odd ways...");
-// Console.WriteLine("Maybe you've been in here for a little too long...");
-// Console.WriteLine("");
-// Console.WriteLine("Continue waiting.");
-// Console.WriteLine("(Y)");
-// // read user input
-// // if Y, then continue to wait (Waiting 7)
-
-// // --------------------------------- //
-
-// // Waiting 7
-// Console.WriteLine("You stare at nothing as you wait.");
-// Console.WriteLine("Everything is gone now.");
-// Console.WriteLine("The clock on the wall...");
-// Console.WriteLine("");
-// Console.WriteLine("The table...");
-// Console.WriteLine("");
-// Console.WriteLine("The chair that you feel yourself sitting on is no longer there...");
-// Console.WriteLine("");
-// Console.WriteLine("...");
-// Console.WriteLine("");
-// Console.WriteLine("You are gone.");
-// Console.WriteLine("");
-// Console.WriteLine("============ Ending 4: Empty Room ============");
-// // ================================= //
-// // ================================= //
 
 // // Your House!
 // // 2 Endings
@@ -733,12 +902,18 @@
 // Console.WriteLine("");
 // Console.WriteLine("============ Ending 8: Mr. Fish ============");
 // ================================= //
-﻿bool gameActive = true;
 
+int[] scenes = [4];
+int nextScene = scenes.Length;
+int currentScene = 0; 
+int scenesSkipped = 0;
+bool gameActive = true;
+SetupScenes();
 Intro();
 
 void Intro()
 {
+    Console.Clear();
     Console.WriteLine("============ Welcome aboard the train! ============");
     Console.WriteLine("Ready to wake up?");
     Console.WriteLine("Y/N");
@@ -760,12 +935,15 @@ void Intro()
     }
 }
 
-int[] scenes = [1]; // add a number here if you add a new scene
-Random.Shared.Shuffle(scenes); // this randomizes the order of scenes
+void SetupScenes()
+{
+    scenes = [1,2,3,4]; // add a number here if you add a new scene
+    Random.Shared.Shuffle(scenes); // this randomizes the order of scenes
 
-int nextScene = scenes.Length; // this sets the next scene to the size of the scenes array
-int currentScene = 0; 
-int scenesSkipped = 0; // this tracking how many times the player does not exit the train, for the stayed ending
+    nextScene = scenes.Length; // this sets the next scene to the size of the scenes array
+    currentScene = 0; 
+    scenesSkipped = 0; // this tracking how many times the player does not exit the train, for the stayed ending
+}
 
 while (gameActive) // main loop
 {
@@ -776,8 +954,9 @@ while (gameActive) // main loop
     }
     else if (scenesSkipped == scenes.Length) // if the player has skipped all scenes run the stayed ending
     {
-        StayedEnding();
         gameActive = false;
+        StayedEnding();
+        Intro();
         continue;
     }
     else // if the game is out of scenes to visit
@@ -791,19 +970,22 @@ while (gameActive) // main loop
     {
         Console.WriteLine("Outside the train you see an abandoned city.");
     }
+    else if (currentScene == 2)
+    {
+        Console.WriteLine("Outside the train you see an empty room.");
+    }
     Console.WriteLine("Are you ready to leave the train? This could be your new start. Leave the train (Y), or stay on (N)?");
     bool leaveTrain = YesOrNo();
     if (leaveTrain == true)
     { // to make the scene visitable add an else if statement here and ask if the scene is the new scene that was added to the scenes array (for example 4)
+        Console.Clear();
         if (currentScene == 1)
         { // Add a function here that runs the scene
-            AbandonedCity();
-            // visit scene 1. 
+            AbandonedCity(); 
         }
         else if (currentScene == 2)
         {
-            // visit scene 2
-            Console.WriteLine("scene 2");
+            EmptyRoom();
         }
         else if (currentScene == 3)
         {
@@ -819,7 +1001,7 @@ while (gameActive) // main loop
         Console.WriteLine("... The train continues to its next stop ...");
         scenesSkipped += 1;
     }
-    
+
 }
 
 
@@ -842,7 +1024,7 @@ void StayedEnding()
 {
 
 // if all options are exhausted, this message is shown:
-
+Console.Clear();
 Console.WriteLine("After everything you decide...");
 Console.WriteLine("You'll never leave the train. You'll always stay. You watch other passengers leave, but you always remain.");
 Console.WriteLine("You're scared of what will happen if you leave. It seems safe here.");
@@ -856,18 +1038,18 @@ Console.WriteLine("============ Ending 9: The Void ============");
 Console.WriteLine("It seems you got trapped in the void. How'd you go and do that? Hmm... Would you like a second chance?");
 Console.WriteLine("");
 Console.WriteLine("Y/N");
-
+bool secondChance = YesOrNo();
 // user input here
 // if user says yes this message is shown:
-
-// if possible, simulate loading times for this message?
-Console.WriteLine("Setting it all back to where it started ...");
-// restart
-
-// if user says no:
-
-Console.WriteLine("Guess you'll stay here then. You must enjoy absoloute misery! Have fun!");
-
-// close
+if (secondChance)
+    {
+        Console.WriteLine("Setting it all back to where it started ..."); // if possible, simulate loading times for this message?
+        SetupScenes();
+        gameActive = true; // restart
+    }
+else // if user says no:
+    {
+        Console.WriteLine("Guess you'll stay here then. You must enjoy absoloute misery! Have fun!"); // close
+    }
 }
 
